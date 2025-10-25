@@ -1,0 +1,10 @@
+.Ld1{
+    background-image: url('https://cdn-wcsm.alura.com.br/2025/04/react-js.jpg');
+    background-position: center;
+    height: 440px;
+}
+
+.Ld1 Button{
+    margin: 250px 550px;
+    padding: 20px;
+}
